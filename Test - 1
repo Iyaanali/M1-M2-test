@@ -1,0 +1,13 @@
+guess = int(input("Pick a number:"))
+n = 25
+if guess is close:
+   print("you are getting warmer")
+elif guess is not close:
+    print("you are getting colder")
+elif:
+    print ("guess is hot")
+elif:
+    print ("guess is ice cold")
+elif:
+     
+     
